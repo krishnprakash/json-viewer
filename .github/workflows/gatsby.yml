@@ -58,7 +58,7 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v7
-        with: "static_site_generator": "gatsby"
+        with: {npm.env.manager}
       - name: Restore cache
         uses: actions/cache@v7
         with:
